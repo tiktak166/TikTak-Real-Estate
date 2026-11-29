@@ -46,7 +46,7 @@ router.get('/', async (req, res, next) => {
 
     const rows = await prisma.listing.findMany({
       where: {
-        status: 'APPROVED',
+        status: { in: ['APPROVED', 'SOLD'] },
         ...(country ? { country: String(country) } : {}),
         ...(type ? { type: String(type).toUpperCase() } : {}),
         ...(['RENT', 'SALE'].includes(transactionType)

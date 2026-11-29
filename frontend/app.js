@@ -94,9 +94,9 @@ function renderListings(rows) {
 
             ${imageMarkup}
 
-            <span class="status">${transactionLabel}</span>
+            <span class="status${String(x.status || '').toUpperCase() === 'SOLD' ? ' sold' : ''}">${String(x.status || '').toUpperCase() === 'SOLD' ? 'SOLD' : transactionLabel}</span>
             <span class="image-caption">
-              ${label} · ${esc(x.country).toUpperCase()}
+              ${label} Â· ${esc(x.country).toUpperCase()}
             </span>
           </a>
 
@@ -104,12 +104,12 @@ function renderListings(rows) {
             <button class="listing-slide-control slide-prev"
               type="button"
               data-slide-prev
-              aria-label="Ifoto ibanza">‹</button>
+              aria-label="Ifoto ibanza">â€¹</button>
 
             <button class="listing-slide-control slide-next"
               type="button"
               data-slide-next
-              aria-label="Ifoto ikurikira">›</button>
+              aria-label="Ifoto ikurikira">â€º</button>
 
             <span class="listing-slide-counter">
               1 / ${images.length}
@@ -137,7 +137,7 @@ function renderListings(rows) {
 
           <div class="listing-footer">
             <b>${esc(x.currency)} ${price}</b>
-            <span>↗</span>
+            <span>â†—</span>
           </div>
 
           <a class="btn btn-yellow listing-details-button"

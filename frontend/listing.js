@@ -169,11 +169,13 @@
     document.title = `${item.title || 'Listing'} | TikTak Real Estate`;
 
     $('detailTitle').textContent = item.title || 'Untitled listing';
-    $('detailType').textContent = [
+    const isSold = String(item.status || '').toUpperCase() === 'SOLD';
+    $('detailType').textContent = isSold ? 'SOLD' : [
       item.type || 'PROPERTY',
       item.transactionType === 'RENT' ? 'FOR RENT' : 'FOR SALE'
     ].join(' | ');
 
+    $('detailType').classList.toggle('sold', isSold);
     $('detailLocation').textContent = formatLocation(item) || 'Location not specified';
     $('detailPrice').textContent = formatPrice(item);
     $('detailDescription').textContent = item.description || 'No description provided.';
