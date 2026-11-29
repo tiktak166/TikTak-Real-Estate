@@ -104,12 +104,12 @@ function renderListings(rows) {
             <button class="listing-slide-control slide-prev"
               type="button"
               data-slide-prev
-              aria-label="Ifoto ibanza">ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¹</button>
+              aria-label="Ifoto ibanza">&#8249;</button>
 
             <button class="listing-slide-control slide-next"
               type="button"
               data-slide-next
-              aria-label="Ifoto ikurikira">ÃƒÂ¢Ã¢â€šÂ¬Ã‚Âº</button>
+              aria-label="Ifoto ikurikira">&#8250;</button>
 
             <span class="listing-slide-counter">
               1 / ${images.length}
@@ -121,7 +121,7 @@ function renderListings(rows) {
 
           <div class="listing-meta">
             ${esc(loc).toUpperCase()}, ${esc(x.country).toUpperCase()}
-            <span>ID: ${esc(x.code)}</span>
+            <span class="listing-id">ID: ${esc(x.code)}</span>
           </div>
 
           <h3>
