@@ -137,7 +137,7 @@ function renderListings(rows) {
 
           <div class="listing-footer">
             <b>${esc(x.currency)} ${price}</b>
-            <span>ÃƒÂ¢Ã¢â‚¬Â Ã¢â‚¬â€</span>
+
           </div>
 
           <a class="btn btn-yellow listing-details-button"
