@@ -523,3 +523,6 @@ body.contact-modal-open{overflow:hidden}
 .listing-image .status.sold { background: #dc2626; color: #fff; }
 
 .detail-type.sold { color: #dc2626; font-weight: 900; }
+
+.listing-image .status.sold { font-size: 14px; padding: 9px 14px; background: #dc2626; color: #fff; }
+.detail-type.sold { font-size: 18px; color: #dc2626; font-weight: 900; }
