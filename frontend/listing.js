@@ -1,4 +1,4 @@
-
+﻿
 (() => {
   const $ = (id) => document.getElementById(id);
 
@@ -155,7 +155,7 @@
     const message = `Hello TikTak, I am interested in ${title}${code}.`;
 
     $('detailWhatsApp').href =
-      `https://wa.me/254142299336?text=${encodeURIComponent(message)}`;
+      `https://wa.me/250793231775?text=${encodeURIComponent(message)}`;
 
     $('detailMessage').href = window.TikTakAPI.token
       ? 'dashboard.html#messages'

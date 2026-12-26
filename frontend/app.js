@@ -1,4 +1,4 @@
-
+﻿
 const $ = s => document.querySelector(s);
 const $$ = s => [...document.querySelectorAll(s)];
 
@@ -323,7 +323,7 @@ function openContactModal(title) {
       `Muraho TikTak, ndifuza amakuru arambuye no kuganira ku giciro cy'itangazo: ${title}.`;
 
     whatsapp.href =
-      `https://wa.me/254142299336?text=${encodeURIComponent(message)}`;
+      `https://wa.me/250793231775?text=${encodeURIComponent(message)}`;
   }
 
   if (modal) {
